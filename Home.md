@@ -1,1 +1,1 @@
-z
+# [Setup](https://github.com/vugi99/nanos-bp-events/wiki/Setup)
